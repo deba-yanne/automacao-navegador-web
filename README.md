@@ -12,6 +12,12 @@ Conjunto de utilitários em **Python** utilizando **Playwright** e **Selenium** 
 * **`capturar_pagina_pdf.py`** *(Selenium + Chrome DevTools Protocol)*
   * Automatiza o Chrome via `webdriver-manager`, executa rolagem completa da página para garantir a renderização de todos os elementos visuais e utiliza `Page.printToPDF` para exportar o conteúdo inteiro em um único arquivo `.pdf` limpo (sem cabeçalhos/rodapés padrão de impressão).
 
+## Como Executar
+
+1. **Capturar imagens de uma página:**
+   ```bash
+   python captura_imagens_pagina.py
+
 ## Pré-requisitos
 
 Instale as dependências do projeto:
