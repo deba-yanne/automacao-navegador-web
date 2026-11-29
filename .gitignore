@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Captura web (perfis de sessão e arquivos gerados localmente)
+.perfil_navegador/
+perfil_playwright/
+saida_imagens/
+saida_pdf/
